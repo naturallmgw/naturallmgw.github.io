@@ -42,7 +42,7 @@ export function friendly(err) {
   const m = {
     'auth/email-already-in-use': 'There is already an account with this email. Try logging in instead.',
     'auth/invalid-email': 'That email address doesn\'t look right.',
-    'auth/weak-password': 'Please choose a password of at least 6 characters.',
+    'auth/weak-password': 'Please choose a password of at least 8 characters.',
     'auth/missing-password': 'Please enter your password.',
     'auth/invalid-credential': 'The email or password is wrong.',
     'auth/wrong-password': 'The email or password is wrong.',

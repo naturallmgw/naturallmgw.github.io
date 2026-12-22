@@ -15,17 +15,7 @@ across the five course sites, which live on the same address under their own pat
 `src/config.js` holds the public web config of the Firebase project.
 Accounts: Authentication with Email/Password. Progress: Firestore, one document per
 learner at `users/{uid}` with `progress` (the five lists), `last`, `name`, `email`.
-Security rules (Firestore > Rules):
-
-```
-rules_version = '2';
-service cloud.firestore {
-  match /databases/{database}/documents {
-    match /users/{uid} {
-      allow read, write: if request.auth != null && request.auth.uid == uid;
-    }
-  }
-}
-```
+Security rules: paste `firestore.rules` into Firestore > Rules and click Publish.
+They let each learner read and write only their own document, and only the fields above.
 
 `naturallmgw.github.io` must be in Authentication > Settings > Authorized domains.

@@ -55,7 +55,7 @@ $('#f-signup').addEventListener('submit', async (e) => {
   const name = $('#sn').value.trim(), email = $('#se').value.trim(), pw = $('#sp').value;
   if (!name) return say(m, 'Please tell us your name.', 'err');
   if (!email) return say(m, 'Please enter your email.', 'err');
-  if (pw.length < 6) return say(m, 'Please choose a password of at least 6 characters.', 'err');
+  if (pw.length < 8) return say(m, 'Please choose a password of at least 8 characters.', 'err');
   busy(f, true); say(m, 'Creating your account…');
   try { await signUp(name, email, pw); await finish(f, m); }
   catch (err) { say(m, friendly(err), 'err'); busy(f, false); }
