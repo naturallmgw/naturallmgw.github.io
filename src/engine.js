@@ -1,5 +1,5 @@
 // Keeps "Mark done" progress in this browser and in the learner's account the same.
-// All ten course sites and the hub live on one web address, so they share
+// All eleven course sites and the hub live on one web address, so they share
 // localStorage and the Firebase sign-in. Each site already saves its progress
 // under its own key; this file copies those keys to and from the account.
 import { KEYS } from './courses.js';

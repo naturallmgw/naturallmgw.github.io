@@ -16,8 +16,8 @@ service cloud.firestore {
       && (!('updatedAt' in d) || d.updatedAt is timestamp)
       && (!('progress' in d) || (d.progress is map
           && d.progress.keys().hasOnly(['sh-done', 'descent-done', 'koc-done', 'pm-done', 'cc-done', 'dt-done',
-            'bl-done', 'js-done', 'jv-done', 'git-done'])))
+            'bl-done', 'js-done', 'jv-done', 'git-done', 'dsa-done'])))
       && (!('last' in d) || (d.last is map
-          && d.last.keys().hasOnly(['sh', 'descent', 'koc', 'pm', 'cc', 'dt', 'bl', 'js', 'jv', 'git'])));
+          && d.last.keys().hasOnly(['sh', 'descent', 'koc', 'pm', 'cc', 'dt', 'bl', 'js', 'jv', 'git', 'dsa'])));
   }
 }

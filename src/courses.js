@@ -1,4 +1,4 @@
-// The ten courses. key = the localStorage key each site already uses for "Mark done".
+// The eleven courses. key = the localStorage key each site already uses for "Mark done".
 export const COURSES = [
   { id: 'sh', path: '/stack-and-heap/', key: 'sh-done', name: 'Stack & Heap', subject: 'C and C++',
     blurb: 'From your first C program down to memory, linking, assembly and how the compiler works.', hue: 'sh' },
@@ -20,6 +20,8 @@ export const COURSES = [
     blurb: 'Java 25 from your first line to the JVM underneath, with Spring Boot, JavaFX, Android and three capstone projects.', hue: 'jv' },
   { id: 'git', path: '/learn-git/', key: 'git-done', name: 'Branch Line', subject: 'Git and GitHub',
     blurb: 'Git and GitHub from your first commit to branches, pull requests, Actions and open source, with a Git playground in every lesson.', hue: 'gl' },
+  { id: 'dsa', path: '/learn-dsa/', key: 'dsa-done', name: 'Junction', subject: 'Data structures and algorithms',
+    blurb: 'Data structures and algorithms from arrays to trees, graphs, dynamic programming and strings, with code in C, C++ and Python.', hue: 'dsa' },
 ];
 export const KEYS = COURSES.map((c) => c.key);
 export const courseForPath = (p) => COURSES.find((c) => p.startsWith(c.path)) || null;

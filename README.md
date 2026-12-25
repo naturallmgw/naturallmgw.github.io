@@ -1,7 +1,7 @@
 # NLM Learn (hub)
 
 The main site at https://naturallmgw.github.io/ : sign up, log in, and see progress
-across the ten course sites, which live on the same address under their own paths.
+across the eleven course sites, which live on the same address under their own paths.
 
 - `public/` pages (`_head`, `_header`, `_footer` are shared pieces), `src/` scripts.
 - `npm run build` writes `dist/`. GitHub Actions deploys it on every push to main.
@@ -14,7 +14,7 @@ across the ten course sites, which live on the same address under their own path
 
 `src/config.js` holds the public web config of the Firebase project.
 Accounts: Authentication with Email/Password. Progress: Firestore, one document per
-learner at `users/{uid}` with `progress` (the ten lists), `last`, `name`, `email`.
+learner at `users/{uid}` with `progress` (the eleven lists), `last`, `name`, `email`.
 Security rules: paste `firestore.rules` into Firestore > Rules and click Publish.
 They let each learner read and write only their own document, and only the fields above.
 

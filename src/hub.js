@@ -4,7 +4,7 @@ import { $, esc, paintAccount } from './ui.js';
 import { start, getState, readSet, readLast } from './engine.js';
 
 // Each course site publishes catalog.json (its tracks and modules) when it is built.
-const FALLBACK = { sh: 52, descent: 83, koc: 55, pm: 60, cc: 79, dt: 70, bl: 65, js: 87, jv: 67, git: 60 };
+const FALLBACK = { sh: 52, descent: 83, koc: 55, pm: 60, cc: 79, dt: 70, bl: 65, js: 87, jv: 67, git: 60, dsa: 93 };
 const catalogs = {};
 Promise.all(COURSES.map(async (c) => {
   try { const r = await fetch(c.path + 'catalog.json', { cache: 'no-cache' }); if (r.ok) catalogs[c.id] = await r.json(); } catch (e) {}

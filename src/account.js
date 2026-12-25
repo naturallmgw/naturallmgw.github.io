@@ -13,7 +13,7 @@ function tab(which) {
   $('#t-signup').setAttribute('aria-selected', String(!login));
   $('#f-login').hidden = !login; $('#f-signup').hidden = login;
   $('#ah').textContent = login ? 'Welcome back' : 'Create your account';
-  $('#al').textContent = login ? 'Log in to pick up where you left off on all ten courses.' : 'Free. Your finished lessons on all ten courses are saved to it.';
+  $('#al').textContent = login ? 'Log in to pick up where you left off on all eleven courses.' : 'Free. Your finished lessons on all eleven courses are saved to it.';
 }
 $('#t-login').onclick = () => tab('login');
 $('#t-signup').onclick = () => tab('signup');
@@ -85,7 +85,7 @@ start().catch((e) => console.warn(e));
 window.addEventListener('nl-sync', (e) => {
   if (!$('#in').hidden) {
     const s = e.detail.status;
-    $('#mstat').textContent = s === 'synced' ? 'Your progress on all ten courses is saved to this account.' : s === 'syncing' ? 'Saving your progress…' : s === 'offline' ? 'You\'re offline. Your progress will be saved when you reconnect.' : $('#mstat').textContent;
+    $('#mstat').textContent = s === 'synced' ? 'Your progress on all eleven courses is saved to this account.' : s === 'syncing' ? 'Saving your progress…' : s === 'offline' ? 'You\'re offline. Your progress will be saved when you reconnect.' : $('#mstat').textContent;
   }
 });
 void esc;
